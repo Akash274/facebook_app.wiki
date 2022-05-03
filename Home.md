@@ -38,32 +38,32 @@ This class will display all the images that are being fetched and it directs to 
 ## Demonstration of Application working
 ### Homepage
 This is our hoepage
-![screenshot image](screenshots/a1.PNG)
+![](https://github.com/Akash274/facebook_app/blob/main/screenshots/a1.PNG)
 
 ### Facebook Logged In
 Confirmation message is received once you have been successfully logged in to the server
-![screenshot image](screenshots/a2.PNG)
+![](https://github.com/Akash274/facebook_app/blob/main/screenshots/a2.PNG)
 
 ### Search Bar 
 To search the image tags for relevant image 
 
-![screenshot image](screenshots/a3.PNG)
-![screenshot image](screenshots/a4.PNG)
+![](https://github.com/Akash274/facebook_app/blob/main/screenshots/a3.PNG)
+![](https://github.com/Akash274/facebook_app/blob/main/screenshots/a4.PNG)
 ### Image retrieved by the keyword
 Image that is fetched from the datastore by the keyword though which you're trying to search the image
-![screenshot image](screenshots/a5.PNG)
+![](https://github.com/Akash274/facebook_app/blob/main/screenshots/a5.PNG)
 
 ### Post image on Facebook
 Image can be posted on the face through the share button
-![screenshot image](screenshots/a6.PNG)
+![](https://github.com/Akash274/facebook_app/blob/main/screenshots/a6.PNG)
 
 ### Shared image on Facebook
 Example of the posted image on Facebook
-![screenshot image](screenshots/a7.PNG)
+![](https://github.com/Akash274/facebook_app/blob/main/screenshots/a7.PNG)
 
 
 ### Facebook Project
-![screenshot image](screenshots/a12.PNG)
+![](https://github.com/Akash274/facebook_app/blob/main/screenshots/a12.PNG)
 #
 ## GAE Issues and GAE Datastore
 #
@@ -72,13 +72,13 @@ We were unable to use multiple labels for searching the image.
 example when we tried search for car and bike in the same image the application was crashing.
 
 ### Google Project
-![screenshot image](screenshots/a11.PNG)
+![](https://github.com/Akash274/facebook_app/blob/main/screenshots/a11.PNG)
 ### Image on Google Datastore
-![screenshot image](screenshots/a8.PNG)
+![](https://github.com/Akash274/facebook_app/blob/main/screenshots/a8.PNG)
 ### Google app engine activity
-![screenshot image](screenshots/a9.PNG)
+![](https://github.com/Akash274/facebook_app/blob/main/screenshots/a9.PNG)
 ### Gooogle Cloud Vision
-![screenshot image](screenshots/a10.PNG)
+![](https://github.com/Akash274/facebook_app/blob/main/screenshots/a10.PNG)
 
 #
 ## Java Code Documentation
@@ -87,4 +87,4 @@ example when we tried search for car and bike in the same image the application 
 
 #
 ## Analytics Project 1 Proposal
-![screenshot image](screenshots/a13.PNG)
+![](https://github.com/Akash274/facebook_app/blob/main/screenshots/a13.PNG)
