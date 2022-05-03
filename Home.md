@@ -11,8 +11,6 @@ For this project, we have created an application which allows the user to upload
 ### Description
 ### Demonstration of Application working
 ### GAE Issues and GAE Datastore
-### Java Code Documentation
-
 ### Analytics Project 1 Proposal
 
 #
@@ -80,9 +78,7 @@ example when we tried search for car and bike in the same image the application 
 ### Gooogle Cloud Vision
 ![](https://github.com/Akash274/facebook_app/blob/main/screenshots/a10.PNG)
 
-#
-## Java Code Documentation
-#
+
 
 
 #
