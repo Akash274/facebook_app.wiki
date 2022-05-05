@@ -4,5 +4,6 @@
 ### Proposal
 ### Description
 ### Demonstration of Application working
-### GAE Issues and GAE Datastore
+### GAE Issues
+### Javadoc Documentation
 ### Analytics Project 1 Proposal
